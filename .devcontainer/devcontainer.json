@@ -4,5 +4,5 @@
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
   "forwardPorts": [8000],
-  "postStartCommand": "docker compose up -d"
+  "postStartCommand": "cd app && docker compose up -d"
 }
